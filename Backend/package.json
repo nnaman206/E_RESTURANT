@@ -1,0 +1,24 @@
+{
+  "name": "e_resturant",
+  "version": "1.0.0",
+  "description": "Restaurant Management System",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nnaman206/E_RESTURANT.git"
+  },
+  "author": "NAMAN GOEL",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
